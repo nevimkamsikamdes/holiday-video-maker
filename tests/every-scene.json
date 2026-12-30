@@ -1,0 +1,96 @@
+{
+  "title": "Every kind of scene and every style of text, together with docs/example.json",
+  "language": "en",
+  "format": "portrait",
+  "music": [{"file": "own-sunny-1", "fromBeat": 32, "phoneUntil": "call"}],
+  "route": [
+    {"name": "Lisbon", "flag": "🇵🇹", "place": "L1", "scenery": "city"},
+    {"name": "Zermatt", "flag": "🇨🇭", "place": "L3", "by": "bus", "scenery": "mountains"},
+    {"name": "Venice", "flag": "🇮🇹", "place": "L4", "by": "car", "scenery": "beach"},
+    {"name": "Zermatt", "flag": "🇨🇭", "place": "L3", "by": "camper", "scenery": "countryside"},
+    {"name": "Madeira", "flag": "🇵🇹", "place": "L2", "by": "plane", "scenery": "island"},
+    {"name": "Lisbon", "flag": "🇵🇹", "place": "L1", "by": "ship", "scenery": "city"}
+  ],
+  "crew": [
+    {"file": "mia", "name": "Mia"},
+    {"file": "ben", "name": "Ben", "seat": [50, 62]},
+    {"file": "zoe", "name": "Zoe"},
+    {"file": "leo", "name": "Leo", "seat": [50, 62]}
+  ],
+  "layers": [{"text": "DAY 3", "style": "day", "fromScene": "sticker", "toScene": "card"}],
+  "scenes": [
+    {
+      "id": "chat",
+      "type": "chat",
+      "beats": 6,
+      "name": "The crew",
+      "messages": [
+        {"text": "Are we going?", "at": 0},
+        {"text": "Bags are packed! 🧳", "at": 1.5, "who": "me"},
+        {"text": "Let's gooo", "at": 3}
+      ]
+    },
+    {"id": "call", "type": "call", "beats": 6, "state": "incoming", "name": "Summer", "sub": "is calling", "media": ["P004"], "transition": "whip"},
+    {"id": "map", "type": "map", "beats": 6, "stops": ["Lisbon", "Zermatt", "Venice"], "transition": "dark"},
+    {"id": "bus", "type": "travel", "leg": 0, "beats": 9, "jump": 2.5, "heading": "Hop on!", "sign": "City Tour", "transition": "page"},
+    {"id": "car", "type": "travel", "leg": 1, "beats": 9, "jump": 2.5, "day": "Day 5", "extras": ["caps"], "transition": "spin"},
+    {"id": "van", "type": "travel", "leg": 2, "beats": 9, "jump": 2.5, "extras": ["night"], "transition": "glitch"},
+    {"id": "fire", "type": "travel", "leg": 4, "beats": 9, "jump": 2.5, "extras": ["fireworks"], "heading": "Happy new year!", "transition": "film"},
+    {"id": "sticker", "type": "sticker", "media": "P007", "text": "So high!", "beats": 4, "transition": "tunnel"},
+    {"id": "stripes", "type": "stripes", "text": "Holiday", "icon": "🌴", "beats": 4, "transition": "paper"},
+    {
+      "id": "card",
+      "type": "card",
+      "beats": 4,
+      "rays": true,
+      "transition": "stripes",
+      "texts": [
+        {"text": "Chapter 1", "style": "label", "y": 36},
+        {"text": "The *best*\nweek", "style": "big", "y": 50, "at": 0.5}
+      ]
+    },
+    {"id": "behind", "media": "P002", "textBehind": "Zoe", "beats": 4, "transition": "figure"},
+    {"id": "montage", "type": "montage", "media": ["P001", "P003", "P005", "P006", "P009"], "step": 1, "transition": "flash"},
+    {
+      "id": "frame",
+      "media": "P009",
+      "frame": true,
+      "beats": 3,
+      "transition": "circle",
+      "texts": [{"text": "all of us", "style": "hand", "y": 17, "arrow": true}]
+    },
+    {"id": "kaleidoscope", "type": "kaleidoscope", "media": "V002", "pattern": 5, "beats": 5, "transition": "dissolve", "emoji": ["🦋"]},
+    {
+      "id": "styles",
+      "media": "P003",
+      "beats": 8,
+      "transition": "whip",
+      "texts": [
+        {"text": "Wavy wave", "style": "wavy", "y": 15},
+        {"text": "Rrring!", "style": "jiggle", "y": 28},
+        {"text": "Hello?", "style": "bubble", "side": "left", "y": 42},
+        {"text": "Hi there!", "style": "bubble", "side": "right", "y": 54},
+        {"text": "Dolphin", "style": "badge", "icon": "🐬", "number": "Animal 1", "y": 66},
+        {"text": "and now the news", "style": "caption", "y": 86}
+      ]
+    },
+    {
+      "id": "styles2",
+      "media": "V002",
+      "from": 1,
+      "to": 5,
+      "beats": 7,
+      "transition": "cube",
+      "texts": [
+        {"text": "Mia: we need more ice cream", "style": "message", "icon": "🍦"},
+        {"text": "5 JUL 2026\n11:10 AM", "style": "camera"},
+        {"text": "Bold", "style": "bold", "y": 45},
+        {"text": "🎈", "style": "emoji", "y": 62},
+        {"text": "PLAY", "style": "vhs", "at": 4, "y": 90}
+      ]
+    },
+    {"id": "boomerang", "media": "V001", "from": 1, "to": 4, "trick": "boomerang", "beats": 4, "transition": "smoke"},
+    {"id": "rewind", "type": "rewind", "beats": 8, "transition": "dark"},
+    {"id": "ended", "type": "call", "state": "ended", "name": "Summer", "media": ["P004"], "beats": 4, "transition": "black"}
+  ]
+}

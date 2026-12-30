@@ -1,0 +1,19 @@
+# Private: photos, videos and films never leave this computer
+/drop-here/*
+/trips/*
+/finished/*
+!/drop-here/.gitkeep
+!/trips/.gitkeep
+!/finished/.gitkeep
+
+# Made by the tools, can be made again
+node_modules/
+/tools/.cache/
+/tools/models/
+
+# Of the system and of Claude on this computer
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/settings.local.json
+.claude/worktrees/

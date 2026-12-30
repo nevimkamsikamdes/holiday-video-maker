@@ -1,0 +1,42 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --version)",
+      "Bash(node tools/setup.mjs)",
+      "Bash(node tools/import.mjs *)",
+      "Bash(node tools/preview.mjs *)",
+      "Bash(node tools/look.mjs *)",
+      "Bash(node tools/beats.mjs *)",
+      "Bash(node tools/cutout.mjs *)",
+      "Bash(node tools/music.mjs *)",
+      "Bash(node tools/build.mjs *)",
+      "Bash(node tools/check.mjs *)",
+      "Bash(node tools/share.mjs *)",
+      "Bash(node tools/voice.mjs *)",
+      "Bash(node tools/demo.mjs)",
+      "Bash(node tools/demo.mjs *)",
+      "Bash(open drop-here)",
+      "Bash(open finished)",
+      "Bash(explorer drop-here)",
+      "Bash(explorer finished)",
+      "PowerShell(node --version)",
+      "PowerShell(node tools/setup.mjs)",
+      "PowerShell(node tools/import.mjs *)",
+      "PowerShell(node tools/preview.mjs *)",
+      "PowerShell(node tools/look.mjs *)",
+      "PowerShell(node tools/beats.mjs *)",
+      "PowerShell(node tools/cutout.mjs *)",
+      "PowerShell(node tools/music.mjs *)",
+      "PowerShell(node tools/build.mjs *)",
+      "PowerShell(node tools/check.mjs *)",
+      "PowerShell(node tools/share.mjs *)",
+      "PowerShell(node tools/voice.mjs *)",
+      "PowerShell(node tools/demo.mjs)",
+      "PowerShell(node tools/demo.mjs *)",
+      "PowerShell(explorer drop-here)",
+      "PowerShell(explorer finished)",
+      "Edit(/trips/**)"
+    ],
+    "deny": ["Edit(/trips/*/originals/**)"]
+  }
+}

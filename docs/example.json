@@ -1,0 +1,34 @@
+{
+ "title": "Four friends, four places",
+ "language": "en",
+ "format": "portrait",
+ "colors": {"main": "#ff4f5e", "second": "#ffd23f", "third": "#12b5cb"},
+ "music": [{"file": "own-sunny-1", "fromBeat": 36}],
+ "route": [
+  {"name": "Lisbon", "flag": "🇵🇹", "place": "L1", "scenery": "city"},
+  {"name": "Madeira", "flag": "🇵🇹", "place": "L2", "by": "ship", "scenery": "island"},
+  {"name": "Zermatt", "flag": "🇨🇭", "place": "L3", "by": "plane", "scenery": "mountains"},
+  {"name": "Venice", "flag": "🇮🇹", "place": "L4", "by": "train", "scenery": "city"}
+ ],
+ "crew": [
+  {"file": "mia", "name": "Mia"},
+  {"file": "ben", "name": "Ben"},
+  {"file": "zoe", "name": "Zoe"},
+  {"file": "leo", "name": "Leo"}
+ ],
+ "scenes": [
+  {"id": "title", "type": "title", "text": "HELLO\nSUMMER", "sub": "a film made of drawings", "media": [{"shot": "V001", "from": 0.5}, "P004"], "beats": 4},
+  {"id": "start", "media": "P001", "move": "right", "beats": 4, "texts": [{"text": "Lisbon", "sub": "day one", "style": "place"}]},
+  {"id": "ship", "type": "travel", "leg": 0, "beats": 12, "jump": 5, "heading": "All aboard!", "names": true, "sign": "SEA YOU", "jumpers": "🐬", "transition": "cube"},
+  {"id": "beach", "media": "V001", "from": 1, "to": 5, "beats": 5, "sound": 0.5, "transition": "wave", "texts": [{"text": "Finally\nbeach!", "style": "playful", "y": 22}]},
+  {"id": "together", "type": "split", "layout": "rows", "media": ["P003", "P005"], "beats": 4, "transition": "whip"},
+  {"id": "plane", "type": "travel", "leg": 1, "beats": 10, "jump": 3, "heading": "Up and away", "transition": "zoom"},
+  {"id": "mountains", "media": "P006", "move": "left", "beats": 4, "transition": "smoke", "texts": [{"text": "4,478 m", "style": "stamp", "y": 72}]},
+  {"id": "polaroids", "type": "polaroids", "media": ["P007", "P004", "P008"], "captions": ["so high up!", "the last sun", "camping 🏕️"], "beats": 5, "transition": "page"},
+  {"id": "train", "type": "travel", "leg": 2, "beats": 9, "jump": 2.5, "heading": "Tickets, please!", "extras": ["late"], "transition": "stripes"},
+  {"id": "night", "media": "V003", "from": 0.4, "to": 5.8, "ramp": "launch", "beats": 4, "transition": "circle"},
+  {"id": "cast", "type": "cast", "beats": 4, "transition": "whip"},
+  {"id": "route", "type": "route", "beats": 8, "hold": 3, "heading": "Our trip", "numbers": ["4 friends", "3 countries"], "transition": "flash"},
+  {"id": "end", "type": "wall", "media": ["P001", "P002", "P003", "P004", "P005", "P006", "P007", "P008", "P009", "P010"], "beats": 5, "transition": "tunnel", "texts": [{"text": "Now it's\nyour turn!", "style": "playful", "y": 46, "size": 1.1}]}
+ ]
+}
