@@ -26,7 +26,7 @@ You don't need to know anything about editing films or about programming.
 
 ## The demo film
 
-It is made of drawings, so that nobody's private photos are in here. Yours will show your own photos and videos. If no player shows up here, [download the film](docs/demo.mp4).
+It is made of drawings, so that nobody's private photos are in here. Yours will show your own photos and videos. The player starts without sound, switch it on at the bottom. If you see no player here, [download the film](docs/demo.mp4).
 
 https://github.com/user-attachments/assets/c95f4824-e686-4845-8e69-098344ea3554
 

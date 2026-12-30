@@ -26,7 +26,7 @@ Nemusíš umět stříhat ani programovat.
 
 ## Ukázkový film
 
-Je z kreslených obrázků, aby tu nebyly ničí soukromé fotky. V tom tvém budou tvoje vlastní. Když tu není vidět přehrávač, [stáhni si film](docs/demo.mp4).
+Je z kreslených obrázků, aby tu nebyly ničí soukromé fotky. V tom tvém budou tvoje vlastní. Přehrávač začíná bez zvuku, zapni si ho dole. Když tu žádný přehrávač nevidíš, [stáhni si film](docs/demo.mp4).
 
 https://github.com/user-attachments/assets/c95f4824-e686-4845-8e69-098344ea3554
 
