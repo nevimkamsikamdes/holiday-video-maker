@@ -10,7 +10,7 @@ Po každé dovolené zůstanou v telefonech stovky fotek a videí a film z nich 
 
 Nemusíš umět stříhat ani programovat.
 
-**[Pusť si ukázkový film](docs/demo.mp4)** (45 vteřin, se zvukem). Je z kreslených obrázků, aby tu nebyly ničí soukromé fotky. V tom tvém budou tvoje vlastní.
+**[Pusť si ukázkový film](#ukázkový-film)** (45 vteřin, se zvukem).
 
 ## Co z toho vyleze
 
@@ -23,6 +23,12 @@ Nemusíš umět stříhat ani programovat.
 - **Změny vlastními slovy.** „Hudba je moc nahlas“, „vyhoď tu fotku s kloboukem“. Dostaneš novou verzi a stará zůstane.
 
 <img src="docs/images/scenes.webp" alt="Šest obrázků z ukázkového filmu: název, letadlo, tři polaroidy, člověk představený jménem, mapa cesty a stěna fotek">
+
+## Ukázkový film
+
+Je z kreslených obrázků, aby tu nebyly ničí soukromé fotky. V tom tvém budou tvoje vlastní. Když tu není vidět přehrávač, [stáhni si film](docs/demo.mp4).
+
+https://github.com/user-attachments/assets/c95f4824-e686-4845-8e69-098344ea3554
 
 ## Co potřebuješ
 

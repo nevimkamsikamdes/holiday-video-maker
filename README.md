@@ -10,7 +10,7 @@ After every holiday there are hundreds of photos and videos on the phones, and n
 
 You don't need to know anything about editing films or about programming.
 
-**[Watch the demo film](docs/demo.mp4)** (45 seconds, with sound). It is made of drawings, so that nobody's private photos are in here. Yours will show your own photos and videos.
+**[Watch the demo film](#the-demo-film)** (45 seconds, with sound).
 
 ## What you get
 
@@ -23,6 +23,12 @@ You don't need to know anything about editing films or about programming.
 - **Changes in plain words.** "The music is too loud", "leave out the photo with the hat". You get a new version, the old one stays.
 
 <img src="docs/images/scenes.webp" alt="Six pictures from the demo film: the title, a plane, three polaroids, a person introduced by name, the map of the trip and a wall of photos">
+
+## The demo film
+
+It is made of drawings, so that nobody's private photos are in here. Yours will show your own photos and videos. If no player shows up here, [download the film](docs/demo.mp4).
+
+https://github.com/user-attachments/assets/c95f4824-e686-4845-8e69-098344ea3554
 
 ## What you need
 
